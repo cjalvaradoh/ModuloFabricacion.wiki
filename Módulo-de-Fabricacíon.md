@@ -14,22 +14,22 @@ Cancelada).
 ## 3. Funcionalidades Requeridas
 El módulo debe contar con un mínimo de 5 pantallas y un máximo de 10, con las
 siguientes funcionalidades principales:
-**3.1. Panel de Control**
+* **3.1. Panel de Control**
 * Vista general de las órdenes de producción.
 * Gráficos y KPI sobre la eficiencia del proceso.
-**3.2. Creación de Órdenes de Producción**
+* **3.2. Creación de Órdenes de Producción**
 * Formulario para registrar nuevas órdenes.
 * Selección de materiales y asignación de recursos.
 * Programación de fechas de inicio y entrega.
-**3.3. Seguimiento de Producción**
+* **3.3. Seguimiento de Producción**
 * Visualización del estado de cada orden.
 * Registro de avances y cambios en tiempo real.
 * Historial de cambios y comentarios.
-**3.4. Control de Materiales**
+* **3.4. Control de Materiales**
 * Monitoreo del consumo de materia prima.
 * Registro de desperdicios y ajustes.
 * Integración con inventario (si aplica).
-**3.5. Reportes y Análisis**
+* **3.5. Reportes y Análisis**
 * Generación de reportes de producción (diario, semanal, mensual).
 * Exportación de datos en formatos CSV y PDF.
 * Indicadores de eficiencia y productividad.
