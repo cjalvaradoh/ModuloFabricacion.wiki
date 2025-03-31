@@ -39,7 +39,7 @@ Dado que el módulo es para gestión de fabricación y debe ser intuitivo y efic
   
 ## Resumen de Tecnologías Recomendadas
 - Backend: ASP.NET Core (C#).
-- Frontend: Razor Pages o Blazor.
+- Frontend: javascript, html, css y Bootstrap
 - Base de datos: SQL Server o PostgreSQL.
 - ORM: Entity Framework Core.
 - Contenedores: Docker.
