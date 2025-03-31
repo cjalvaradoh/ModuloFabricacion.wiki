@@ -1,4 +1,3 @@
-Welcome to the ModuloFabricacion wiki!
 # Requerimientos del Programa
 ## 1. Descripción General del Módulo
 Se requiere el desarrollo de un módulo de producción que permita la gestión y seguimiento de los procesos de fabricación dentro de nuestra empresa. Este módulo debe integrarse con el sistema actual y garantizar una interfaz intuitiva y eficiente para los usuarios.
