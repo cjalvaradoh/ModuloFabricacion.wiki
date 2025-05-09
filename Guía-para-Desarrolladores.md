@@ -21,11 +21,11 @@ Esta configuración permite mantener un entorno de desarrollo controlado, reprod
 
 Layout de Pantallas
 
-*** ## Login, Registro y Dashboard**
+## **Login, Registro y Dashboard**
 
-*** ## Orden y Seguimiento Produccion**
+## **Orden y Seguimiento Produccion**
 
-***##  Materiales y Reportes**
+## **Materiales y Reportes**
 
 
 **## Materiales**
