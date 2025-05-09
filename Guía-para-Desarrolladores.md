@@ -21,15 +21,14 @@ Esta configuración permite mantener un entorno de desarrollo controlado, reprod
 
 Layout de Pantallas
 
-* Login, Registro y Dashboard
+*** ## Login, Registro y Dashboard**
 
-* Orden y Seguimiento Produccion
+*** ## Orden y Seguimiento Produccion**
 
-* Materiales y Reportes
-Concepto General
-Ambas pantallas siguen el patrón de arquitectura MVC, con una separación clara de responsabilidades entre modelos, vistas y controladores.
+***##  Materiales y Reportes**
 
-Materiales
+
+**## Materiales**
 Esta pantalla permite gestionar todos los materiales requeridos para los procesos de producción. Se contemplan materias primas e insumos. Entre los datos gestionados están:
 
 * Nombre
