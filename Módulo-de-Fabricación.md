@@ -22,4 +22,4 @@ Esta funcionalidad permitirá visualizar el estado actual de cada orden, registr
 ##  3.4. Control de Materiales
 Permitirá monitorear el consumo de materia prima durante el proceso productivo. También se podrá registrar el desperdicio generado y realizar ajustes si fuera necesario. Esta sección puede integrarse con el sistema de inventario si se dispone de uno.
 ##  3.5. Reportes y Análisis
-El módulo generará reportes detallados de producción en diferentes periodos (diario, semanal, mensual). Los datos podrán exportarse en formatos CSV y PDF. Se incluirán indicadores clave de eficiencia, productividad y rendimiento operativo.
+El módulo generará reportes detallados de producción en diferentes periodos (diario, semanal, mensual). Los datos podrán exportarse en formatos CSV o PDF. Se incluirán indicadores clave de eficiencia, productividad y rendimiento operativo.
