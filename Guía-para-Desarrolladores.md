@@ -57,7 +57,7 @@ En el método HttpPost Edit, se agregó lógica para almacenar imágenes a trav�
 
 Validación de datos y redireccionamiento adecuado tras edición o creación.
 
-**## Vista**
+## **Vista**
 La vista fue diseñada con:
 
 HTML y Bootstrap para una interfaz responsive y amigable.
