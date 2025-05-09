@@ -13,13 +13,13 @@ El desarrollo de este módulo tiene como finalidad cumplir con los siguientes ob
 
 ## Funcionalidades Requeridas
 El módulo debe incluir entre 5 y 10 pantallas interactivas que representen las funcionalidades esenciales para la operación eficiente del área de producción. A continuación, se describen las funcionalidades clave:
-## * 3.1. Panel de Control
+##  3.1. Panel de Control
 Este panel mostrará una vista general de todas las órdenes de producción activas e históricas. Incluirá gráficos, métricas clave (KPIs) y paneles de indicadores que reflejen la eficiencia del proceso, tiempos de producción y nivel de cumplimiento.
-## * 3.2. Creación de Órdenes de Producción
+##  3.2. Creación de Órdenes de Producción
 Una pantalla específica permitirá registrar nuevas órdenes de producción. Incluirá un formulario donde se podrán seleccionar los materiales necesarios, asignar recursos humanos y técnicos, así como programar las fechas estimadas de inicio y entrega.
-## * 3.3. Seguimiento de Producción
+##  3.3. Seguimiento de Producción
 Esta funcionalidad permitirá visualizar el estado actual de cada orden, registrar los avances y modificaciones en tiempo real, y acceder al historial de cambios y comentarios asociados a cada orden.
-## * 3.4. Control de Materiales
+##  3.4. Control de Materiales
 Permitirá monitorear el consumo de materia prima durante el proceso productivo. También se podrá registrar el desperdicio generado y realizar ajustes si fuera necesario. Esta sección puede integrarse con el sistema de inventario si se dispone de uno.
-## * 3.5. Reportes y Análisis
+##  3.5. Reportes y Análisis
 El módulo generará reportes detallados de producción en diferentes periodos (diario, semanal, mensual). Los datos podrán exportarse en formatos CSV y PDF. Se incluirán indicadores clave de eficiencia, productividad y rendimiento operativo.
