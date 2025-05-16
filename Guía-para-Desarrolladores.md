@@ -40,3 +40,5 @@ Sistema integral para la gestión de procesos de producción que incluye:
 3. Cuenta activa en [Cloudinary](https://cloudinary.com/)
 4. (Opcional) Docker Desktop para despliegues
 
+---
+### 🚀 Primeros Pasos
