@@ -75,5 +75,10 @@ Sistema integral para la gestión de procesos de producción que incluye:
 
 ---
 
+###🔗 Diagrama de Flujo
+
+![Clase UML](https://github.com/user-attachments/assets/70c7557c-8be8-45ba-b664-e6d5e85a6b6f)
+
+---
 
 
