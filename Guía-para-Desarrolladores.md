@@ -118,9 +118,9 @@ public async Task<IActionResult> Create(
 ### 🤝 Contribuciones
 ## 🔄 Flujo de Trabajo
 1. Crear rama:
-git checkout -b feature/nombre-funcionalidad
+`git checkout -b feature/nombre-funcionalidad`
 2. Hacer commits descriptivos:
-git commit -m "Agrega manejo de imágenes en materiales"
+`git commit -m "Agrega manejo de imágenes en materiales"`
 
 ---
 
