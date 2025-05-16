@@ -82,10 +82,12 @@ Sistema integral para la gestión de procesos de producción que incluye:
 ---
 
 ### 🏗 Módulos Detallados
-## Módulo de Materiales
-##MaterialesController.cs (Extracto)
 
- ```bash
+## Módulo de Materiales
+
+### MaterialesController.cs (Extracto)
+
+```csharp
 [HttpPost]
 [ValidateAntiForgeryToken]
 public async Task<IActionResult> Create(
@@ -111,7 +113,6 @@ public async Task<IActionResult> Create(
     return View(material);
 }
 
- ```
 ---
 
 ### 🤝 Contribuciones
