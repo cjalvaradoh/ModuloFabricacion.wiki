@@ -46,9 +46,9 @@ Sistema integral para la gestión de procesos de producción que incluye:
 ### 🚀 Primeros Pasos
 
 1. **Clonar repositorio:**  
- ```bash
-   git clone https://github.com/tu-repo/produccion-system.git  
-   cd produccion-system
+
+   `git clone https://github.com/tu-repo/produccion-system.git  `
+   `cd produccion-system`
 
 2. **Restaurar paquetes:**  
    `dotnet restore`
