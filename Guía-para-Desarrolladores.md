@@ -148,7 +148,7 @@ public async Task<IActionResult> Create(
 
 ---
 
-## 📌 Documentación actualizada: 2023-11-15
+## 📌 Documentación actualizada: 2025-05-16
 
 
 
