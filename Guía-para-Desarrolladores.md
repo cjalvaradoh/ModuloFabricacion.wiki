@@ -49,3 +49,7 @@ Sistema integral para la gestión de procesos de producción que incluye:
 ```bash
 git clone https://github.com/tu-repo/produccion-system.git
 cd produccion-system
+
+#### 2. Restaurar paquetes
+```bash
+dotnet restore
