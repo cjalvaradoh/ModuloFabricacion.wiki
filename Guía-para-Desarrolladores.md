@@ -60,3 +60,20 @@ Sistema integral para la gestión de procesos de producción que incluye:
    `dotnet run`
 ---
 
+### 🗂️ Estructura del Proyecto
+#### 📂 Directorios Principales
+
+| Carpeta           | Descripción                        |
+|-------------------|-------------------------------------|
+| `Controllers/`     | Controladores MVC                  |
+| `Models/`          | Modelos de datos                   |
+| `Views/`           | Vistas Razor                       |
+| `Services/`        | Lógica de negocio                  |
+| `Migrations/`      | Migraciones de EF Core             |
+| `wwwroot/`         | Archivos estáticos                 |
+| `Properties/`      | Configuraciones adicionales        |
+
+---
+
+
+
