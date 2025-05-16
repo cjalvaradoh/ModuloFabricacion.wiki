@@ -41,7 +41,9 @@ Sistema integral para la gestión de procesos de producción que incluye:
 4. (Opcional) Docker Desktop para despliegues
 
 ---
+
 ### 🚀 Primeros Pasos
+
 ```bash
 # Clonar repositorio
 git clone https://github.com/tu-repo/produccion-system.git
@@ -55,4 +57,3 @@ dotnet ef database update
 
 # Ejecutar aplicación
 dotnet run
-
