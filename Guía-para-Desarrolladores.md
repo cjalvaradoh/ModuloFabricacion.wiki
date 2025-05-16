@@ -1,18 +1,6 @@
 # 🚀 Guía Completa para Desarrolladores - Sistema de Gestión de Producción
 
-## 📌 Tabla de Contenidos
-1. [Introducción](#-introducción)
-2. [Tecnologías y Entorno](#-tecnologías-y-entorno)
-3. [Configuración Inicial](#-configuración-inicial)
-4. [Estructura del Proyecto](#-estructura-del-proyecto)
-5. [Módulos Detallados](#-módulos-detallados)
-6. [API Reference](#-api-reference)
-7. [Troubleshooting](#-troubleshooting)
-8. [Contribuciones](#-contribuciones)
-9. [Anexos Técnicos](#-anexos-técnicos)
-
 ---
-
 ## 🌟 Introducción
 Sistema integral para la gestión de procesos de producción que incluye:
 - Autenticación segura de usuarios
@@ -33,6 +21,8 @@ Sistema integral para la gestión de procesos de producción que incluye:
 | Base de Datos            | SQL Server                  | 2019+    |
 | ORM                      | Entity Framework Core       | 7.0      |
 
+---
+
 ### 📚 Librerías Clave
 ```text
 - CloudinaryDotNet (1.16.0) - Para gestión de imágenes
@@ -40,15 +30,20 @@ Sistema integral para la gestión de procesos de producción que incluye:
 - Chart.js (3.9.1) - Visualización de datos
 - Bootstrap (5.2.3) - Estilos frontend
 
-### ⚙ Configuración Inicial
-##🔧 Requisitos Previos
+---
+
+## ⚙ Configuración Inicial
+
+### 🔧 Requisitos Previos
 1. Instalar [.NET 6 SDK](https://dotnet.microsoft.com/download)
 2. SQL Server 2019+ con permisos suficientes
 3. Cuenta activa en [Cloudinary](https://cloudinary.com/)
 4. (Opcional) Docker Desktop para despliegues
 
+---
+
 ### 🚀 Primeros Pasos
-''bash
+```bash
 # Clonar repositorio
 git clone https://github.com/tu-repo/produccion-system.git
 cd produccion-system
@@ -62,16 +57,18 @@ dotnet ef database update
 # Ejecutar aplicación
 dotnet run
 
+---
+
 ###⚙ Configuración de Ambiente
 ##Archivo appsettings.json:
 
 {
   "ConnectionStrings": {
     "DefaultConnection": "Server=.;Database=ProduccionDB;Trusted_Connection=True;"
-  },
   }
 }
 
+---
 
 ###� Estructura del Proyecto
 ##📂 Directorios Principales
