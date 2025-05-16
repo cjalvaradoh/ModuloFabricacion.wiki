@@ -43,6 +43,7 @@ Sistema integral para la gestión de procesos de producción que incluye:
 ---
 
 ### 🚀 Primeros Pasos
+
 ```bash
 # Clonar repositorio
 git clone https://github.com/tu-repo/produccion-system.git
@@ -57,29 +58,36 @@ dotnet ef database update
 # Ejecutar aplicación
 dotnet run
 
+
 ---
 
-###⚙ Configuración de Ambiente
-##Archivo appsettings.json:
+### ⚙ Configuración de Ambiente
 
+#### Archivo `appsettings.json`:
+
+```json
 {
   "ConnectionStrings": {
     "DefaultConnection": "Server=.;Database=ProduccionDB;Trusted_Connection=True;"
   }
 }
 
+
 ---
 
-###� Estructura del Proyecto
-##📂 Directorios Principales
-ProduccionSystem/
-├── Controllers/       # Controladores MVC
-├── Models/            # Modelos de datos
-├── Views/             # Vistas Razor
-├── Services/          # Lógica de negocio
-├── Migrations/        # Migraciones de EF Core
-├── wwwroot/           # Archivos estáticos
-└── Properties/        # Configuraciones adicionales
+### 🗂️ Estructura del Proyecto
+
+#### 📂 Directorios Principales
+
+| Carpeta           | Descripción                        |
+|-------------------|-------------------------------------|
+| `Controllers/`     | Controladores MVC                  |
+| `Models/`          | Modelos de datos                   |
+| `Views/`           | Vistas Razor                       |
+| `Services/`        | Lógica de negocio                  |
+| `Migrations/`      | Migraciones de EF Core             |
+| `wwwroot/`         | Archivos estáticos                 |
+| `Properties/`      | Configuraciones adicionales        |
 
 ---
 
